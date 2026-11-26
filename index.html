@@ -1,0 +1,571 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <title>Yosua Vincencius | Web Developer &amp; Designer</title>
+    <meta
+      name="description"
+      content="Portofolio Yosua Vincencius, web developer dan designer. Lihat project website dan game, lalu hubungi untuk bekerja sama."
+    />
+    <meta name="theme-color" content="#0b1019" />
+    <meta
+      property="og:title"
+      content="Yosua Vincencius | Web Developer & Designer"
+    />
+    <meta
+      property="og:description"
+      content="Portofolio website dan game karya Yosua Vincencius."
+    />
+    <meta property="og:type" content="website" />
+
+    <!-- LOGO / FAVICON -->
+    <link rel="icon" type="image/jpeg" href="assets/logo.jpg" />
+
+    <!-- FONT -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@400;500;600;700&family=Instrument+Serif:ital@0;1&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- ICON (khusus logo brand: GitHub, WhatsApp, HTML, CSS, JS, PHP) -->
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css"
+    />
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="style.css" />
+  </head>
+
+  <body>
+    <a class="skip" href="#main">Lewati ke konten utama</a>
+
+    <!-- ================= NAVBAR ================= -->
+    <header class="site-header" id="siteHeader">
+      <nav class="nav wrap" aria-label="Navigasi utama">
+        <a
+          class="brand"
+          href="#home"
+          aria-label="Yosua Vincencius, kembali ke atas"
+        >
+          <img src="assets/logo.jpg" alt="" width="40" height="40" />
+          <span>Yosua Vincencius</span>
+        </a>
+
+        <ul class="nav-links" id="navLinks">
+          <li><a href="#about">Tentang</a></li>
+          <li><a href="#skills">Keahlian</a></li>
+          <li><a href="#projects">Project</a></li>
+          <li><a href="#certifications">Sertifikasi</a></li>
+          <li><a href="#contact">Kontak</a></li>
+        </ul>
+
+        <a class="btn btn--small nav-cta" href="#contact">Hubungi saya</a>
+
+        <button
+          class="menu-btn"
+          id="menuBtn"
+          type="button"
+          aria-expanded="false"
+          aria-controls="navLinks"
+          aria-label="Buka menu"
+        >
+          <span></span>
+          <span></span>
+        </button>
+      </nav>
+    </header>
+
+    <main id="main">
+      <!-- ================= HOME ================= -->
+      <section class="hero" id="home">
+        <div class="wrap hero__grid">
+          <div class="hero__copy">
+            <p class="status" data-in style="--d: 0ms">
+              <span class="status__dot" aria-hidden="true"></span>
+              Student / Freelancer
+            </p>
+
+            <h1 class="hero__name" aria-label="Yosua Vincencius">
+              <span class="hero__line" data-in style="--d: 90ms">Yosua</span>
+              <span class="hero__line" data-in style="--d: 190ms"
+                >Vincencius</span
+              >
+            </h1>
+
+            <p class="hero__role" data-in style="--d: 330ms">
+              Web Developer &amp; Designer
+            </p>
+
+            <p class="hero__lead" data-in style="--d: 400ms">
+              Saya membuat website dan game sebagai bagian dari project dan
+              pengembangan kemampuan saya di bidang teknologi.
+            </p>
+
+            <div class="hero__actions" data-in style="--d: 470ms">
+              <a class="btn btn--primary" href="#projects">Lihat project</a>
+              <a class="btn btn--ghost" href="#contact">Hubungi saya</a>
+            </div>
+
+            <!-- SOSIAL MEDIA
+                 Mau tambah Instagram / LinkedIn? Salin satu <li> di bawah,
+                 ganti href dan ikonnya (fab fa-instagram / fab fa-linkedin). -->
+            <ul class="social" data-in style="--d: 540ms">
+              <li>
+                <a
+                  href="https://github.com/vincenciusy-lang"
+                  target="_blank"
+                  rel="noopener"
+                  aria-label="GitHub Yosua"
+                >
+                  <i class="fab fa-github" aria-hidden="true"></i>
+                </a>
+              </li>
+              <li>
+                <a
+                  href="https://wa.me/6285282459579"
+                  target="_blank"
+                  rel="noopener"
+                  aria-label="WhatsApp Yosua"
+                >
+                  <i class="fab fa-whatsapp" aria-hidden="true"></i>
+                </a>
+              </li>
+              <li>
+                <a
+                  href="mailto:vincenciusy@gmail.com"
+                  aria-label="Kirim email ke Yosua"
+                >
+                  <svg
+                    viewBox="0 0 24 24"
+                    width="18"
+                    height="18"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="1.8"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                    aria-hidden="true"
+                  >
+                    <rect x="3" y="5" width="18" height="14" rx="2" />
+                    <path d="m3 7 9 6 9-6" />
+                  </svg>
+                </a>
+              </li>
+            </ul>
+          </div>
+
+          <figure class="hero__photo glow-frame" data-in style="--d: 250ms">
+            <span class="glow-frame__halo" aria-hidden="true"></span>
+            <img
+              src="assets/hipus.jpg"
+              alt="Foto Yosua Vincencius"
+              width="900"
+              height="1350"
+              fetchpriority="high"
+            />
+          </figure>
+        </div>
+      </section>
+
+      <!-- ================= ABOUT ================= -->
+      <section class="block" id="about" aria-labelledby="aboutTitle">
+        <div class="wrap split">
+          <h2 class="split__title" id="aboutTitle">Tentang saya</h2>
+
+          <div class="split__body">
+            <p class="lead">
+              Perkenalkan, nama saya Yosua Vincencius. Saya tertarik pada dunia
+              teknologi, programming, dan desain website.
+            </p>
+            <p class="body-text">
+              Saya senang membuat website yang sederhana, modern, cepat, dan
+              mudah digunakan.
+            </p>
+
+            <dl class="facts">
+              <div>
+                <dt>Nama</dt>
+                <dd>Yosua Vincencius</dd>
+              </div>
+              <div>
+                <dt>Email</dt>
+                <dd>
+                  <a href="mailto:vincenciusy@gmail.com"
+                    >vincenciusy@gmail.com</a
+                  >
+                </dd>
+              </div>
+              <div>
+                <dt>Lokasi</dt>
+                <dd>Parungkuda, Perum Bojong Kokosan</dd>
+              </div>
+              <div>
+                <dt>Status</dt>
+                <dd>Student / Freelancer</dd>
+              </div>
+            </dl>
+          </div>
+        </div>
+      </section>
+
+      <!-- ================= SKILLS ================= -->
+      <section
+        class="block block--tint"
+        id="skills"
+        aria-labelledby="skillsTitle"
+      >
+        <div class="wrap split">
+          <h2 class="split__title" id="skillsTitle">Keahlian</h2>
+
+          <ul class="skills split__body">
+            <li class="skill">
+              <i class="fab fa-html5 skill__icon" aria-hidden="true"></i>
+              <div class="skill__main">
+                <h3>HTML</h3>
+                <p>Membuat struktur website yang semantik dan terstruktur.</p>
+              </div>
+              <div class="skill__meter">
+                <span class="skill__track"
+                  ><span class="skill__fill" style="--level: 100%"></span
+                ></span>
+                <span class="skill__num">100%</span>
+              </div>
+            </li>
+
+            <li class="skill">
+              <i class="fab fa-css3-alt skill__icon" aria-hidden="true"></i>
+              <div class="skill__main">
+                <h3>CSS</h3>
+                <p>Membuat desain website yang modern dan responsif.</p>
+              </div>
+              <div class="skill__meter">
+                <span class="skill__track"
+                  ><span class="skill__fill" style="--level: 90%"></span
+                ></span>
+                <span class="skill__num">90%</span>
+              </div>
+            </li>
+
+            <li class="skill">
+              <i class="fab fa-js skill__icon" aria-hidden="true"></i>
+              <div class="skill__main">
+                <h3>JavaScript</h3>
+                <p>Membuat website menjadi interaktif dan dinamis.</p>
+              </div>
+              <div class="skill__meter">
+                <span class="skill__track"
+                  ><span class="skill__fill" style="--level: 90%"></span
+                ></span>
+                <span class="skill__num">90%</span>
+              </div>
+            </li>
+
+            <li class="skill">
+              <i class="fab fa-php skill__icon" aria-hidden="true"></i>
+              <div class="skill__main">
+                <h3>PHP</h3>
+                <p>Membuat sistem website menggunakan backend.</p>
+              </div>
+              <div class="skill__meter">
+                <span class="skill__track"
+                  ><span class="skill__fill" style="--level: 95%"></span
+                ></span>
+                <span class="skill__num">95%</span>
+              </div>
+            </li>
+          </ul>
+        </div>
+      </section>
+
+      <!-- ================= PROJECTS ================= -->
+      <section class="block" id="projects" aria-labelledby="projectsTitle">
+        <div class="wrap">
+          <header class="block__head">
+            <h2 id="projectsTitle">Project saya</h2>
+            <p>Klik gambar untuk membuka project secara online.</p>
+          </header>
+
+          <!-- PROJECT 1 -->
+          <article class="project">
+            <a
+              class="project__shot"
+              href="https://vincenciusy-lang.github.io/toko-book/"
+              target="_blank"
+              rel="noopener"
+              aria-label="Buka project CBI Bookmart"
+            >
+              <div class="frame">
+                <div class="frame__bar" aria-hidden="true">
+                  <i></i><i></i><i></i>
+                  <span>vincenciusy-lang.github.io/toko-book</span>
+                </div>
+                <img
+                  src="assets/book.jpg"
+                  alt="Tampilan dashboard admin CBI Bookmart: laporan pemasukan"
+                  width="1357"
+                  height="634"
+                  loading="lazy"
+                />
+              </div>
+            </a>
+
+            <div class="project__info">
+              <p class="project__type">Website</p>
+              <h3>CBI Bookmart</h3>
+              <p>
+                Website toko buku yang menjual berbagai jenis buku: komik,
+                novel, dan buku coding. Tampilannya modern dan responsif,
+                dilengkapi dashboard admin untuk mengelola kategori, data buku,
+                pesanan, dan laporan pemasukan.
+              </p>
+              <a
+                class="link"
+                href="https://vincenciusy-lang.github.io/toko-book/"
+                target="_blank"
+                rel="noopener"
+              >
+                Buka project
+                <svg
+                  viewBox="0 0 24 24"
+                  width="18"
+                  height="18"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="1.8"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  aria-hidden="true"
+                >
+                  <path d="M7 17 17 7M8 7h9v9" />
+                </svg>
+              </a>
+            </div>
+          </article>
+
+          <!-- PROJECT 2 -->
+          <article class="project project--flip">
+            <a
+              class="project__shot"
+              href="https://vincenciusy-lang.github.io/christmas-adventure/"
+              target="_blank"
+              rel="noopener"
+              aria-label="Mainkan game Christmas Adventure"
+            >
+              <div class="frame">
+                <div class="frame__bar" aria-hidden="true">
+                  <i></i><i></i><i></i>
+                  <span>vincenciusy-lang.github.io/christmas-adventure</span>
+                </div>
+                <img
+                  src="assets/game.jpg"
+                  alt="Tampilan game Christmas Adventure: Santa melawan bos robot di dunia bersalju"
+                  width="1279"
+                  height="720"
+                  loading="lazy"
+                />
+              </div>
+            </a>
+
+            <div class="project__info">
+              <p class="project__type">Game</p>
+              <h3>Christmas Adventure</h3>
+              <p>
+                Game petualangan bertema Natal. Tujuan permainannya adalah
+                mengambil kado besar, dengan lebih dulu melawan bos robot dan
+                anak buahnya.
+              </p>
+              <a
+                class="link"
+                href="https://vincenciusy-lang.github.io/christmas-adventure/"
+                target="_blank"
+                rel="noopener"
+              >
+                Mainkan game
+                <svg
+                  viewBox="0 0 24 24"
+                  width="18"
+                  height="18"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="1.8"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  aria-hidden="true"
+                >
+                  <path d="M7 17 17 7M8 7h9v9" />
+                </svg>
+              </a>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <!-- ================= CERTIFICATIONS ================= -->
+      <!-- Cara menambah sertifikat: salin satu <article class="cert"> lalu
+           ganti judul, penerbit, tahun, dan gambar (taruh file di folder assets/).
+           Jika belum ada gambar, hapus tag <img> dan biarkan ikon placeholder. -->
+      <section
+        class="block block--tint"
+        id="certifications"
+        aria-labelledby="certTitle"
+      >
+        <div class="wrap">
+          <header class="block__head">
+            <h2 id="certTitle">Sertifikasi</h2>
+            <p></p>
+          </header>
+
+          <div class="certs">
+            <article class="cert">
+              <div class="cert__frame glow-frame">
+                <span class="glow-frame__halo" aria-hidden="true"></span>
+                <div class="cert__shot">
+                  <i class="fa-solid fa-award" aria-hidden="true"></i>
+                  <img
+                    src="assets/fikasi.jpg"
+                    alt="Sertifikat SIDANG PKL"
+                    loading="lazy"
+                  />
+                </div>
+              </div>
+              <h3>Sertifikat SIDANG PKL</h3>
+              <p>Nama penerbit &middot; 2026</p>
+            </article>
+
+            <article class="cert">
+              <div class="cert__frame glow-frame">
+                <span class="glow-frame__halo" aria-hidden="true"></span>
+                <div class="cert__shot">
+                  <i class="fa-solid fa-certificate" aria-hidden="true"></i>
+                  <img src="assets/sertifikat.jpg" loading="lazy" />
+                </div>
+              </div>
+              <h3>Sertifikat PKL</h3>
+              <p>Nama penerbit &middot; 2026</p>
+            </article>
+
+            <article class="cert">
+              <div class="cert__frame glow-frame">
+                <span class="glow-frame__halo" aria-hidden="true"></span>
+                <div class="cert__shot">
+                  <i class="fa-solid fa-medal" aria-hidden="true"></i>
+                  <img
+                    src="assets/serti.jpg"
+                    alt="CERTIFICATE OF ACHIEVEMENT"
+                    loading="lazy"
+                  />
+                </div>
+              </div>
+              <h3>CERTIFICATE OF ACHIEVEMENT</h3>
+              <p>Nama penerbit &middot; 2026</p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- ================= CONTACT ================= -->
+      <section class="block" id="contact" aria-labelledby="contactTitle">
+        <div class="wrap contact">
+          <div class="contact__intro">
+            <h2 id="contactTitle">Punya project atau ingin berdiskusi?</h2>
+            <p class="body-text">
+              Silakan hubungi saya lewat salah satu cara di bawah ini, atau
+              tulis pesan lewat formulir.
+            </p>
+
+            <ul class="contact__list">
+              <li>
+                <span class="contact__label">Email</span>
+                <a href="mailto:vincenciusy@gmail.com">vincenciusy@gmail.com</a>
+              </li>
+              <li>
+                <span class="contact__label">WhatsApp</span>
+                <a
+                  href="https://wa.me/6285282459579"
+                  target="_blank"
+                  rel="noopener"
+                  >+62 852-8245-9579</a
+                >
+              </li>
+              <li>
+                <span class="contact__label">Lokasi</span>
+                <span>Parungkuda, Perum Bojong Kokosan</span>
+              </li>
+            </ul>
+          </div>
+
+          <!-- Formulir ini membuka WhatsApp dengan pesan yang sudah terisi -->
+          <form class="form" id="contactForm">
+            <div class="field">
+              <label for="fName">Nama</label>
+              <input
+                id="fName"
+                name="nama"
+                type="text"
+                autocomplete="name"
+                required
+              />
+            </div>
+
+            <div class="field">
+              <label for="fEmail">Email <small>(opsional)</small></label>
+              <input
+                id="fEmail"
+                name="email"
+                type="email"
+                autocomplete="email"
+              />
+            </div>
+
+            <div class="field">
+              <label for="fMsg">Pesan</label>
+              <textarea id="fMsg" name="pesan" rows="5" required></textarea>
+            </div>
+
+            <button type="submit" class="btn btn--primary">
+              Kirim lewat WhatsApp
+            </button>
+            <p
+              class="form__hint"
+              id="formHint"
+              role="status"
+              aria-live="polite"
+            >
+              Pesan akan terbuka di WhatsApp, tinggal ditekan kirim.
+            </p>
+          </form>
+        </div>
+      </section>
+    </main>
+
+    <!-- ================= FOOTER ================= -->
+    <footer class="site-footer">
+      <div class="wrap site-footer__row">
+        <p>© 2026 Yosua Vincencius. All rights reserved.</p>
+        <a href="#home" class="to-top">
+          Kembali ke atas
+          <svg
+            viewBox="0 0 24 24"
+            width="18"
+            height="18"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="1.8"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+            aria-hidden="true"
+          >
+            <path d="M12 19V5M5 12l7-7 7 7" />
+          </svg>
+        </a>
+      </div>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
